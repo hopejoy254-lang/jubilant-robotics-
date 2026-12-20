@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jubilant Robots — Robotics & Coding for Kids</title>
+  <meta name="claude:search" content="A business website for Jubilant Robots, robotics and coding classes for children aged 6 to 16. Parents read about classes, holiday camps, robot birthday parties, school workshops and robot kits, compare prices in Kenyan shillings, order a business website, and book through WhatsApp. It looks like a bright, playful landing page with teal and orange colours and a friendly robot illustration." />
+  <meta name="description" content="Jubilant Robots — fun, hands-on robotics and coding classes, camps and parties for kids aged 6–16." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#0d9488" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Jubilant Robots" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="logo"><span class="logo__mark">⚙</span> Jubilant Robots</a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Main">
+        <a href="#services">Programs</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#pricing">Prices</a>
+        <a href="#websites">Websites</a>
+        <a href="#contact">Book</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="icon-sun">☀</span><span class="icon-moon">☾</span>
+        </button>
+        <button type="button" class="btn btn--ghost btn--sm install-btn" data-install hidden>📲 <span class="long">Get the </span>App</button>
+        <a href="#contact" class="btn btn--primary btn--sm nav__cta">Book a free trial</a>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="blob blob--1"></div>
+      <div class="blob blob--2"></div>
+      <div class="blob blob--3"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="pill reveal">🎉 First class is FREE — book today</span>
+          <h1 class="reveal">
+            Kids learn to build <span class="nowrap"><span class="gradient-text" id="typed">robots</span><span class="cursor">|</span></span><br />
+            and have fun doing it.
+          </h1>
+          <p class="hero__lead reveal">
+            Jubilant Robots runs hands-on robotics, coding and electronics classes for
+            children aged 6–16. Small groups, friendly teaching, and every child takes
+            home real skills for the future.
+          </p>
+          <div class="hero__buttons reveal">
+            <a href="#contact" class="btn btn--primary btn--magnetic">Book a free trial →</a>
+            <a href="#services" class="btn btn--ghost">See programs</a>
+          </div>
+          <div class="hero__trust reveal">
+            <p>✅ Ages 6–16 &nbsp;·&nbsp; ✅ Max 8 kids per group &nbsp;·&nbsp; ✅ No experience needed</p>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="card-stack" id="tilt">
+            <div class="glass glass--main">
+              <div class="glass__top"><i></i><i></i><i></i></div>
+              <svg class="robot" viewBox="0 0 200 180" role="img" aria-label="A friendly robot waving">
+                <line x1="100" y1="12" x2="100" y2="34" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <circle class="robot__bulb" cx="100" cy="10" r="7"/>
+                <rect x="58" y="32" width="84" height="62" rx="18" class="robot__head"/>
+                <circle cx="82" cy="60" r="10" fill="#fff"/><circle class="robot__eye" cx="82" cy="60" r="5"/>
+                <circle cx="118" cy="60" r="10" fill="#fff"/><circle class="robot__eye" cx="118" cy="60" r="5"/>
+                <path d="M84 80 Q100 90 116 80" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+                <rect x="66" y="100" width="68" height="56" rx="14" class="robot__body"/>
+                <circle cx="88" cy="122" r="6" fill="#fde047"/><circle cx="112" cy="122" r="6" fill="#86efac"/>
+                <rect x="86" y="136" width="28" height="6" rx="3" fill="#fff" opacity=".7"/>
+                <rect x="36" y="106" width="26" height="12" rx="6" class="robot__arm"/>
+                <g class="robot__wave"><rect x="138" y="88" width="12" height="30" rx="6" class="robot__arm"/></g>
+                <rect x="76" y="158" width="14" height="16" rx="4" class="robot__arm"/><rect x="110" y="158" width="14" height="16" rx="4" class="robot__arm"/>
+              </svg>
+              <p class="glass__label">Built by students in class 🛠️</p>
+            </div>
+            <div class="glass glass--float glass--a">🤖 Real robots</div>
+            <div class="glass glass--float glass--b">💡 Coding made fun</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#services" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ SKILLS MARQUEE ============ -->
+    <section class="marquee" aria-label="Skills kids learn">
+      <div class="marquee__track">
+        <span>Robotics</span><span>Coding</span><span>Electronics</span><span>Scratch</span><span>Python</span><span>Arduino</span><span>3D Design</span><span>Problem Solving</span><span>Teamwork</span>
+        <span>Robotics</span><span>Coding</span><span>Electronics</span><span>Scratch</span><span>Python</span><span>Arduino</span><span>3D Design</span><span>Problem Solving</span><span>Teamwork</span>
+      </div>
+    </section>
+
+    <!-- ============ PROGRAMS (ways to earn) ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Programs</span>
+          <h2>Something for <span class="gradient-text">every young inventor</span></h2>
+          <p>Choose a weekly class, a holiday camp, a party — or bring robotics to your school.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="feature reveal">
+            <div class="feature__icon" style="--g1:#14b8a6;--g2:#0ea5e9">🤖</div>
+            <h3>Weekend Robotics Classes</h3>
+            <p>Weekly 2-hour sessions where kids build and program a new robot step by step.</p>
+            <a href="#pricing" class="link">See prices →</a>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon" style="--g1:#f97316;--g2:#facc15">🏕️</div>
+            <h3>Holiday Bootcamps</h3>
+            <p>5-day camps in April, August and December. Kids finish with a robot show for parents.</p>
+            <a href="#contact" class="link">Reserve a spot →</a>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon" style="--g1:#ec4899;--g2:#f97316">🎂</div>
+            <h3>Robot Birthday Parties</h3>
+            <p>We bring the robots to your home or venue. Guests build, race and battle robots!</p>
+            <a href="#contact" class="link">Book a party →</a>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon" style="--g1:#6366f1;--g2:#0ea5e9">🏫</div>
+            <h3>School & Club Workshops</h3>
+            <p>After-school robotics clubs and one-day STEM workshops for schools and churches.</p>
+            <a href="#contact" class="link">Request a visit →</a>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon" style="--g1:#22c55e;--g2:#14b8a6">📦</div>
+            <h3>Robot Starter Kits</h3>
+            <p>Buy a ready-to-build kit with easy instructions so learning continues at home.</p>
+            <a href="#contact" class="link">Order a kit →</a>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon" style="--g1:#0ea5e9;--g2:#22d3ee">💻</div>
+            <h3>Online Coding Lessons</h3>
+            <p>Live one-on-one or small-group lessons in Scratch and Python from anywhere.</p>
+            <a href="#contact" class="link">Start online →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section--alt" id="about">
+      <div class="container about">
+        <div class="about__media reveal">
+          <div class="about__frame">
+            <div class="about__shape"></div>
+            <div class="about__badge">
+              <strong>6–16</strong>
+              <span>years old</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__text reveal">
+          <span class="eyebrow">About us</span>
+          <h2>Hi, I'm <span class="gradient-text">HopeJoy Martin.</span></h2>
+          <p>
+            I started Jubilant Robots because every child deserves the chance to create
+            technology — not just use it. In our classes, kids learn by building: they wire,
+            code, test and fix real robots, growing confidence, creativity and problem-solving
+            skills along the way.
+          </p>
+          <ul class="checklist">
+            <li>Patient, friendly teaching for complete beginners</li>
+            <li>All equipment provided — just bring curiosity</li>
+            <li>Parents get progress updates and a final showcase</li>
+          </ul>
+
+          <div class="stats">
+            <div class="stat"><span class="stat__num" data-count="8">0</span><span class="stat__plus"></span><p>Kids max per group</p></div>
+            <div class="stat"><span class="stat__num" data-count="12">0</span><span class="stat__plus"></span><p>Weeks per course</p></div>
+            <div class="stat"><span class="stat__num" data-count="100">0</span><span class="stat__plus">%</span><p>Hands-on learning</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Projects</span>
+          <h2>What your child <span class="gradient-text">will build</span></h2>
+        </div>
+
+        <div class="filters reveal" role="tablist">
+          <button class="filter is-active" data-filter="all">All</button>
+          <button class="filter" data-filter="beginner">Beginner</button>
+          <button class="filter" data-filter="advanced">Advanced</button>
+          <button class="filter" data-filter="code">Coding</button>
+        </div>
+
+        <div class="grid grid--3 portfolio">
+          <article class="project reveal" data-cat="beginner">
+            <div class="project__img" style="--g1:#14b8a6;--g2:#0ea5e9"><span>🚗</span></div>
+            <div class="project__info"><h3>Line-Following Car</h3><p>Beginner · Sensors & motors</p></div>
+          </article>
+          <article class="project reveal" data-cat="beginner">
+            <div class="project__img" style="--g1:#f97316;--g2:#facc15"><span>💡</span></div>
+            <div class="project__info"><h3>Light-Up Night Lamp</h3><p>Beginner · Simple circuits</p></div>
+          </article>
+          <article class="project reveal" data-cat="code">
+            <div class="project__img" style="--g1:#6366f1;--g2:#0ea5e9"><span>🎮</span></div>
+            <div class="project__info"><h3>My First Video Game</h3><p>Coding · Scratch</p></div>
+          </article>
+          <article class="project reveal" data-cat="advanced">
+            <div class="project__img" style="--g1:#22c55e;--g2:#14b8a6"><span>🌱</span></div>
+            <div class="project__info"><h3>Smart Plant Waterer</h3><p>Advanced · Arduino</p></div>
+          </article>
+          <article class="project reveal" data-cat="advanced">
+            <div class="project__img" style="--g1:#ec4899;--g2:#f97316"><span>🦾</span></div>
+            <div class="project__info"><h3>Robot Arm</h3><p>Advanced · Servos & control</p></div>
+          </article>
+          <article class="project reveal" data-cat="code">
+            <div class="project__img" style="--g1:#0ea5e9;--g2:#1e3a8a"><span>🐍</span></div>
+            <div class="project__info"><h3>Talking Chatbot</h3><p>Coding · Python</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section section--alt" id="how">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">How it works</span>
+          <h2>Getting started is <span class="gradient-text">easy</span></h2>
+        </div>
+        <div class="grid grid--3">
+          <article class="feature reveal">
+            <div class="feature__icon" style="--g1:#14b8a6;--g2:#0ea5e9">📲</div>
+            <h3>1. Message us</h3>
+            <p>Fill in the booking form or WhatsApp us on 0187 393 872 with your child's age.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon" style="--g1:#f97316;--g2:#facc15">🎁</div>
+            <h3>2. Free trial class</h3>
+            <p>Your child joins a free first class to build a mini robot and meet the group.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature__icon" style="--g1:#22c55e;--g2:#14b8a6">🚀</div>
+            <h3>3. Join & grow</h3>
+            <p>Pick a plan, pay by M-Pesa, and watch your child's skills and confidence grow.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Prices</span>
+          <h2>Simple, <span class="gradient-text">affordable</span> plans</h2>
+          <div class="toggle">
+            <span>Pay monthly</span>
+            <button class="switch" id="billingToggle" role="switch" aria-checked="false" aria-label="Show per-term prices"><span></span></button>
+            <span>Pay per term <em class="save">Save 15%</em></span>
+          </div>
+        </div>
+
+        <div class="grid grid--3 pricing">
+          <div class="plan reveal">
+            <h3>Explorer</h3>
+            <p class="plan__desc">Ages 6–9 · first steps in robotics.</p>
+            <p class="plan__price"><small>KES </small><span data-monthly="3,500" data-yearly="2,990">3,500</span><small>/month</small></p>
+            <ul><li>4 Saturday classes a month</li><li>Simple circuits & robots</li><li>All materials included</li><li>Certificate each term</li></ul>
+            <a href="#contact" class="btn btn--ghost btn--block" data-plan="Explorer">Choose Explorer</a>
+          </div>
+          <div class="plan plan--featured reveal">
+            <span class="plan__tag">Most popular</span>
+            <h3>Builder</h3>
+            <p class="plan__desc">Ages 9–13 · robots + coding.</p>
+            <p class="plan__price"><small>KES </small><span data-monthly="6,000" data-yearly="5,100">6,000</span><small>/month</small></p>
+            <ul><li>8 classes a month</li><li>Arduino & Scratch coding</li><li>Take-home mini robot</li><li>Term-end robot show</li></ul>
+            <a href="#contact" class="btn btn--primary btn--block" data-plan="Builder">Choose Builder</a>
+          </div>
+          <div class="plan reveal">
+            <h3>Inventor</h3>
+            <p class="plan__desc">Ages 12–16 · advanced projects.</p>
+            <p class="plan__price"><small>KES </small><span data-monthly="9,500" data-yearly="8,090">9,500</span><small>/month</small></p>
+            <ul><li>8 classes + 2 online sessions</li><li>Python & robot arms</li><li>Competition preparation</li><li>Own robot kit to keep</li></ul>
+            <a href="#contact" class="btn btn--ghost btn--block" data-plan="Inventor">Choose Inventor</a>
+          </div>
+        </div>
+        <p class="note reveal">Also available: holiday bootcamp KES 8,000 per week · birthday party from KES 15,000 · starter kit from KES 4,500 · school workshops — ask for a quote.</p>
+      </div>
+    </section>
+
+    <!-- ============ WEBSITES FOR BUSINESSES ============ -->
+    <section class="section" id="websites">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">For business owners</span>
+          <h2>We also build <span class="gradient-text">websites for businesses</span></h2>
+          <p>Get your shop, salon, restaurant, church or school online, with a WhatsApp button so customers can reach you in one tap.</p>
+        </div>
+        <div class="grid grid--3 pricing">
+          <div class="plan reveal">
+            <h3>Starter site</h3>
+            <p class="plan__desc">One beautiful page for small businesses.</p>
+            <p class="plan__price"><small>KES </small>8,000</p>
+            <ul><li>Mobile friendly</li><li>WhatsApp & call buttons</li><li>Ready in 3 days</li></ul>
+            <a href="https://wa.me/254187393872?text=Hello%20Jubilant%20Robots!%20I%27d%20like%20a%20Starter%20website." target="_blank" rel="noopener" class="btn btn--ghost btn--block">Order on WhatsApp</a>
+          </div>
+          <div class="plan plan--featured reveal">
+            <span class="plan__tag">Best value</span>
+            <h3>Business site</h3>
+            <p class="plan__desc">Up to 5 pages for growing businesses.</p>
+            <p class="plan__price"><small>KES </small>20,000</p>
+            <ul><li>About, services, gallery & contact</li><li>Google Maps listing</li><li>Ready in 7 days</li></ul>
+            <a href="https://wa.me/254187393872?text=Hello%20Jubilant%20Robots!%20I%27d%20like%20a%20Business%20website." target="_blank" rel="noopener" class="btn btn--primary btn--block">Order on WhatsApp</a>
+          </div>
+          <div class="plan reveal">
+            <h3>Online shop</h3>
+            <p class="plan__desc">Sell your products online.</p>
+            <p class="plan__price"><small>KES </small>45,000</p>
+            <ul><li>Product list with prices</li><li>WhatsApp or M-Pesa ordering</li><li>Training to add products</li></ul>
+            <a href="https://wa.me/254187393872?text=Hello%20Jubilant%20Robots!%20I%27d%20like%20an%20Online%20shop%20website." target="_blank" rel="noopener" class="btn btn--ghost btn--block">Order on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section--alt" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Questions? <span class="gradient-text">Answers.</span></h2>
+        </div>
+        <div class="faq">
+          <details class="reveal" open>
+            <summary>Does my child need any experience?</summary>
+            <p>Not at all. Our classes start from the very basics and go at each child's pace.</p>
+          </details>
+          <details class="reveal">
+            <summary>Do I need to buy a computer or robot?</summary>
+            <p>No. We provide all laptops, robots and parts during class. Kits to take home are optional.</p>
+          </details>
+          <details class="reveal">
+            <summary>How do I pay?</summary>
+            <p>You can pay by M-Pesa or cash, monthly or per term. Paying per term saves you 15%.</p>
+          </details>
+          <details class="reveal">
+            <summary>Is the first class really free?</summary>
+            <p>Yes! Book a free trial class so your child can try it before you pay anything.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / BOOKING ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact reveal">
+          <div class="contact__info">
+            <span class="eyebrow eyebrow--light">Book now</span>
+            <h2>Book your child's free trial class.</h2>
+            <p>Fill in the form and send it to us on WhatsApp. We reply quickly!</p>
+            <ul class="contact__list">
+              <li>👩🏾‍🏫 HopeJoy Martin, Founder</li>
+              <li>📞 Call or WhatsApp: <a href="tel:0187393872">0187 393 872</a></li>
+              <li>💬 <a href="https://wa.me/254187393872" target="_blank" rel="noopener">Chat on WhatsApp →</a></li>
+              <li>💳 M-Pesa & cash accepted</li>
+            </ul>
+          </div>
+
+          <form class="form" id="contactForm" novalidate>
+            <div class="field">
+              <input type="text" id="name" name="name" placeholder=" " required />
+              <label for="name">Parent's name</label>
+            </div>
+            <div class="field">
+              <input type="text" id="age" name="age" placeholder=" " required />
+              <label for="age">Child's age</label>
+            </div>
+            <div class="field">
+              <select id="service" name="service" required>
+                <option value="" disabled selected hidden></option>
+                <option>Free trial class</option>
+                <option>Explorer plan</option>
+                <option>Builder plan</option>
+                <option>Inventor plan</option>
+                <option>Holiday bootcamp</option>
+                <option>Birthday party</option>
+                <option>School workshop</option>
+                <option>Robot starter kit</option>
+                <option>Online coding lessons</option>
+              </select>
+              <label for="service">I'm interested in…</label>
+            </div>
+            <div class="field">
+              <textarea id="message" name="message" rows="3" placeholder=" "></textarea>
+              <label for="message">Anything else? (optional)</label>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">Prepare my booking</button>
+            <a class="btn btn--wa btn--block" id="waLink" href="https://wa.me/254187393872" target="_blank" rel="noopener" hidden>💬 Send booking on WhatsApp</a>
+            <p class="form__status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#home" class="logo"><span class="logo__mark">⚙</span> Jubilant Robots</a>
+        <p class="footer__tag">Robotics & coding for kids aged 6–16.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#services">Programs</a><a href="#projects">Projects</a><a href="#pricing">Prices</a><a href="#contact">Book</a>
+      </div>
+      <div class="footer__links">
+        <a href="tel:0187393872">📞 0187 393 872</a>
+        <button type="button" class="btn btn--primary btn--sm" data-install hidden>📲 Install our app</button>
+      </div>
+    </div>
+    <p class="footer__copy">© <span id="year"></span> Jubilant Robots · Founded by HopeJoy Martin</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast" role="alert"></div>
+
+  <script src="script.js"></script>
+  <script src="install.js"></script>
+  <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

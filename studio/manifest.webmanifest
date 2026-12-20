@@ -1,0 +1,21 @@
+{
+  "name": "Jubilant Robots Website Studio",
+  "short_name": "JR Studio",
+  "description": "Build websites for local businesses, send price quotes on WhatsApp and earn money. By HopeJoy Martin · Jubilant Robots · 0187 393 872.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4faf9",
+  "theme_color": "#0f3d4a",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Build a website", "url": "./#build", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Price quote", "url": "./#quote", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
